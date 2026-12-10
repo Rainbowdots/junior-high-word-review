@@ -12,6 +12,8 @@
   var T_BAR = "barber 是傳統理髮店，主要幫男性剪髮修鬍；hairdresser 做造型、染燙，男女都服務。";
   var T_OWN = "owner 是東西或店的所有人；boss 是你的上司，發薪水給你的人。";
   var T_OFF = "officer 是任何有職位的官員或軍警幹部；police 指警察這個群體，是集合名詞，不加 s，也不說 a police。";
+  var T_JOB = "job 是一份一份算的工作、職務（a job／two jobs）；work 是不可數的工作、事情，也可以當動詞（I work.）。";
+  var T_EMP = "employ 指公司正式、長期聘用，常說 be employed by…；hire 偏短期或臨時，口語比較常用。";
 
   window.WORDBANK = window.WORDBANK || [];
   window.WORDBANK.push({
@@ -72,6 +74,16 @@
         { en: "clerk", zh: "店員" },
         { en: "boss", zh: "老闆", tip: T_OWN }
       ]},
+
+      { id: "work", name: "工作與公司", items: [
+        { en: "business", zh: "生意" },
+        { en: "company", zh: "公司" },
+        { en: "job", zh: "工作", tip: T_JOB },
+        { en: "work", zh: "工作（v. 做事）", tip: T_JOB },
+        { en: "employ", zh: "聘用", tip: T_EMP },
+        { en: "hire", zh: "雇用", tip: T_EMP }
+      ]},
+      
       { id: "outdoor", name: "交通與戶外", items: [
         { en: "driver", zh: "司機" },
         { en: "farmer", zh: "農夫" },
