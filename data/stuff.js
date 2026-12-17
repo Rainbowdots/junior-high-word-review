@@ -5,11 +5,10 @@
 // tip  （選填）撞義字的提示。答錯時自動顯示，卡片上的 ? 也可以點。
 //
 // 組內排序：同字尾的字垂直相鄰。
+// 撞義字（中文會撞或容易混）一律放同一組，共用一條 tip。
 
 (function () {
   var T_SOFA = "sofa 比較正式，扶手和椅背都完整；couch 比較口語，坐起來鬆軟，適合躺著。";
-  var T_FIX = "fix 什麼問題都能修（電腦當機、水管不通）；repair 比較正式，多指實體壞掉要修復。";
-  var T_LAMP = "lamp 是燈具本身（檯燈、立燈）；light 是光線，也可以當「輕的」。";
   var T_TUB = "tub 是浴缸或桶子；tube 是管子（也有牙膏管）。拼字只差一個 e，小心。";
   window.WORDBANK = window.WORDBANK || [];
   window.WORDBANK.push({
@@ -22,13 +21,12 @@
         { en: "chair", zh: "椅子" },
         { en: "desk", zh: "書桌" },
         { en: "bed", zh: "床" },
-        { en: "sofa", zh: "沙發", tip: T_SOFA },
         { en: "bench", zh: "長椅" },
-        { en: "lamp", zh: "燈", tip: T_LAMP }
+        { en: "sofa", zh: "沙發", tip: T_SOFA },
+        { en: "couch", zh: "沙發（口語）", tip: T_SOFA },
+        { en: "armchair", zh: "扶手椅" }
       ]},
       { id: "soft", name: "寢具與布料", items: [
-        { en: "couch", zh: "沙發（口語）", tip: T_SOFA },
-        { en: "armchair", zh: "扶手椅" },
         { en: "blanket", zh: "毯子" },
         { en: "pillow", zh: "枕頭" },
         { en: "sheet", zh: "床單（一張紙）" },
@@ -50,22 +48,22 @@
         { en: "freezer", zh: "冷凍庫" },
         { en: "microwave", zh: "微波爐" },
         { en: "oven", zh: "烤箱" },
-        { en: "stove", zh: "爐子" },
-        { en: "wok", zh: "炒菜鍋" }
+        { en: "stove", zh: "爐子" }
       ]},
       { id: "pots", name: "鍋具與水槽", items: [
         { en: "pot", zh: "鍋子（罐、壺）" },
         { en: "teapot", zh: "茶壺" },
         { en: "pan", zh: "平底鍋" },
+        { en: "wok", zh: "炒菜鍋" },
         { en: "sink", zh: "水槽（v. 下沉）" },
         { en: "faucet", zh: "水龍頭" },
-        { en: "bucket", zh: "水桶" },
-        { en: "tube", zh: "管子", tip: T_TUB }
+        { en: "bucket", zh: "水桶" }
       ]},
       { id: "bath", name: "浴室", items: [
         { en: "bath", zh: "洗澡" },
         { en: "toilet", zh: "馬桶（廁所）" },
         { en: "tub", zh: "浴缸（桶）", tip: T_TUB },
+        { en: "tube", zh: "管子", tip: T_TUB },
         { en: "toothbrush", zh: "牙刷" },
         { en: "mirror", zh: "鏡子" }
       ]},
