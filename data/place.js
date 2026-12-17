@@ -29,7 +29,7 @@
         { en: "back", zh: "在…後面（背部）" },
         { en: "front", zh: "前面" },
         { en: "left", zh: "左邊" },
-        { en: "right", zh: "右邊" },
+        { en: "right", zh: "右邊（對的）" },
         { en: "middle", zh: "中間", tip: T_MID },
         { en: "central", zh: "中央的", tip: T_MID },
         { en: "top", zh: "頂端" }
@@ -83,7 +83,7 @@
         { en: "drugstore", zh: "藥局" }
       ]},
       { id: "place9", name: "假日的去處", items: [
-        { en: "park", zh: "公園" },
+        { en: "park", zh: "公園（v. 停車）" },
         { en: "zoo", zh: "動物園" },
         { en: "museum", zh: "博物館" },
         { en: "theater", zh: "戲院" },
