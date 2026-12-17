@@ -10,7 +10,7 @@
 (function () {
   var T_GOOD = "good 最廣，什麼都能說好；nice 說人和善、事物讓人舒服；kind 是親切、肯幫忙。";
   var T_SMART = "intelligent 最正式，指腦袋好；smart 口語，也指反應快；clever 靠機智、點子多。";
-  var T_STUPID = "stupid 最直接也最重；foolish 指做事沒腦、愚蠢；silly 比較輕，傻氣、有點好笑。";
+  var T_STUPID = "stupid 最直接也最重；foolish 指做事沒腦、愚蠢；silly 比較輕鬆，傻氣、有點好笑。";
   var T_RUDE = "impolite 只是不合禮數；rude 是真的冒犯人，語氣比較重。";
   var T_WORK = "diligent 指一貫勤勉的個性，比較正式；hard-working 是口語，說人很努力工作。";
   window.WORDBANK = window.WORDBANK || [];
