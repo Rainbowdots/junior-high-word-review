@@ -98,9 +98,9 @@ hole 洞、spot 斑點、land 土地、nail 釘子、life 生活、problem 問�
 
 quick 迅速的、well 好地、final 最後的、clear 清楚的、right 對的
 
-### 等「健康」「國家與地區」
+### 等「健康」
 
-cold 感冒、country 國家
+cold 感冒
 
 ### 等「語言」
 
