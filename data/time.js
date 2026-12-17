@@ -5,11 +5,11 @@
 // tip  （選填）撞義字的提示。答錯時自動顯示，卡片上的 ? 也可以點。
 //
 // 組內排序：同字尾的字垂直相鄰。
+// 撞義字（中文會撞或容易混）一律放同一組，共用一條 tip。
 
 (function () {
-  var T_AGO = "ago 一定接在時間後面（three days ago，三天前）；past 是已經過去的那段時間，也可以當「經過」。";
   var T_PM = "a.m. / p.m. 接在鐘點後面（7 a.m.、3 p.m.）；morning、afternoon 是一天裡的時段，不加鐘點。";
-
+  var T_AGO = "ago 一定接在時間後面（three days ago，三天前）；past 是已經過去的那段時間，也可以當「經過」。";
   window.WORDBANK = window.WORDBANK || [];
   window.WORDBANK.push({
     id: "time",
@@ -56,11 +56,13 @@
         { en: "noon", zh: "中午" },
         { en: "afternoon", zh: "下午" },
         { en: "evening", zh: "傍晚" },
+        { en: "night", zh: "晚上" },
         { en: "midnight", zh: "午夜" }
       ]},
       { id: "clock", name: "看時鐘", items: [
         { en: "time", zh: "時間" },
         { en: "clock", zh: "時鐘" },
+        { en: "watch", zh: "手錶（v. 看）" },
         { en: "o'clock", zh: "…點鐘" },
         { en: "hour", zh: "小時" },
         { en: "minute", zh: "分鐘" },
@@ -83,11 +85,9 @@
       ]},
       { id: "days", name: "日子與行程", items: [
         { en: "day", zh: "日子" },
-        { en: "night", zh: "晚上" },
         { en: "weekday", zh: "平日" },
         { en: "weekend", zh: "週末" },
         { en: "calendar", zh: "日曆" },
-        { en: "watch", zh: "手錶（v. 看）" },
         { en: "daily", zh: "每天的" }
       ]},
       { id: "order", name: "快慢與順序", items: [
