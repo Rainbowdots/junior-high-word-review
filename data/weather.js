@@ -24,7 +24,7 @@
         { en: "climate", zh: "氣候" },
         { en: "temperature", zh: "溫度（體溫）" },
         { en: "degree", zh: "度（學位）" },
-        { en: "hot", zh: "熱的" },
+        { en: "hot", zh: "熱的（辣的）" },
         { en: "warm", zh: "溫暖的" }
       ]},
       { id: "weather2", name: "晴天", items: [
@@ -60,7 +60,7 @@
         { en: "earthquake", zh: "地震" }
       ]},
       { id: "weather6", name: "冷與下雪", items: [
-        { en: "cold", zh: "寒冷的" },
+        { en: "cold", zh: "寒冷的（感冒）" },
         { en: "cool", zh: "涼爽的" },
         { en: "freezing", zh: "極冷的" },
         { en: "snow", zh: "下雪" },
