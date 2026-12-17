@@ -26,7 +26,7 @@
         { en: "street", zh: "街道" }
       ]},
       { id: "place2", name: "前後左右", items: [
-        { en: "back", zh: "在…後面" },
+        { en: "back", zh: "在…後面（背部）" },
         { en: "front", zh: "前面" },
         { en: "left", zh: "左邊" },
         { en: "right", zh: "右邊" },
@@ -46,7 +46,7 @@
         { en: "city", zh: "城市" },
         { en: "town", zh: "城鎮" },
         { en: "village", zh: "村莊" },
-        { en: "country", zh: "鄉村" },
+        { en: "country", zh: "鄉村（國家）" },
         { en: "downtown", zh: "市中心" },
         { en: "local", zh: "當地的" },
         { en: "international", zh: "國際的" }
