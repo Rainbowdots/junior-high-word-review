@@ -22,8 +22,7 @@
         { en: "cat", zh: "貓" },
         { en: "kitten", zh: "小貓" },
         { en: "bird", zh: "鳥" },
-        { en: "parrot", zh: "鸚鵡" },
-        { en: "mouse", zh: "老鼠", tip: T_RAT }
+        { en: "parrot", zh: "鸚鵡" }
       ]},
       { id: "farm", name: "農場", items: [
         { en: "cow", zh: "母牛" },
@@ -88,6 +87,7 @@
         { en: "snake", zh: "蛇" },
         { en: "rabbit", zh: "兔子" },
         { en: "bat", zh: "蝙蝠" },
+        { en: "mouse", zh: "老鼠", tip: T_RAT },
         { en: "rat", zh: "大老鼠", tip: T_RAT }
       ]},
       { id: "parts", name: "動作與身體", items: [
