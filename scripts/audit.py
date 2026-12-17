@@ -109,7 +109,7 @@ def check_dropped(allw, rows, spec, bad):
     got = {e.lower() for *_, e, z, t in allw}
     # 哪些標籤已經做成主題了：看 _spec.md 的進度表
     tags = [t for t in ['職業', '交通', '身體部位', '健康', '家庭', '學校',
-                        '動物與昆蟲', '時間', '房屋與居家', '運動與嗜好']
+                        '動物與昆蟲', '時間', '房屋與居家', '運動與嗜好','食物與飲料', '餐具']
             if t in spec]
     miss = []
     for r in rows:
